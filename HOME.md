@@ -138,7 +138,7 @@ BannerAd _bannerAd = BannerAd.from('optional-placement', BannerAd.AD_SIZE_BANNER
 //The last parameter is `doAutoloadWhenCreated` (see below for reference)
 </pre>
 
-### Add BannerAd to the UI
+### Add BannerAd to your UI
 
 Add the BannerAd to your Scaffold or UI hierarchy:
 
@@ -196,7 +196,7 @@ NativeAd _nativeAd = NativeAd.from('optional-placement', NativeAd.NATIVE_TEMPLAT
 //The last parameter is `doAutoloadWhenCreated` (see below for reference)
 </pre>
 
-### Add NativeAd to the UI
+### Add NativeAd to your UI
 
 Add the NativeAd to your Scaffold or UI hierarchy:
 
