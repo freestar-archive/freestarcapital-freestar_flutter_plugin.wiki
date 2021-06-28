@@ -9,6 +9,7 @@ Follow these steps to integrate Freestar Flutter plugin (`freestar_flutter_plugi
 ## Dart Setup
 
 The following are essentially excerpts from our [example main.dart](https://github.com/freestarcapital/freestar_flutter_plugin/blob/main/example/lib/main.dart)
+Please take a look to see how easy it is to integrate Freestar mediation.
 
 ### Initialize Freestar
 
@@ -49,19 +50,18 @@ InterstitialAd _interstitialAd = InterstitialAd.from('optional-placement', myInt
 
 // Loading
 _interstitialAd.interstitialAdListener = myInterstitialAdListener; //if not already set
-_interstitialAd.placement = 'optional-placement';  //if not already set
+_interstitialAd.placement = 'optional-placement';  //optional placement or simply omit if not needed
 
 //optional targeting parameters
 Map targetingParams = Map();
 targetingParams["my-targeting-param1"] = "example value 1";
 targetingParams["my-targeting-param2"] = "example value 2";
-_interstitialAd.targetingParams = targetingParams; //optional
+_interstitialAd.targetingParams = targetingParams; //optional targeting params or simply omit if not needed
 
 _interstitialAd.loadAd();
 </pre>
 
-
-
-
-
-
+When you receive the `onInterstitialLoaded` callback, the interstitial ad is ready to be shown:
+<pre>
+_interstitialAd.showAd();
+</pre>
