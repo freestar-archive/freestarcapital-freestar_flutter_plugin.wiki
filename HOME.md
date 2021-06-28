@@ -220,5 +220,6 @@ _nativeAd.loadAd();  //fetches highest-paying mediation partner ad-fill
 
 When the a fill is received, the NativeAd will automatically display in the position where it was added to the UI and `onNativeAdLoaded` will be called.
 
+# Summary 
 
-
+Integrating Freestar Flutter plugin to display ads in your Flutter app is easy.  As mentioned, please see our [example main.dart](https://github.com/freestarcapital/freestar_flutter_plugin/blob/main/example/lib/main.dart)
