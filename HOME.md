@@ -72,7 +72,7 @@ Make sure to implement the `RewardedAdListener` interface. E.g.
 
 <pre>
 class _MyAppState extends State<MyApp>
-    implements RewardedAdListener, InterstitialAdListener
+    implements RewardedAdListener
 </pre>
 
 Declare/Instantiate `RewardedAd`
@@ -100,3 +100,63 @@ When you receive the `onRewardedAdLoaded` callback, the Rewarded ad is ready to 
 <pre>
 _rewardedAd.showAd();  //Display fullscreen Rewarded ad
 </pre>
+
+
+### Banner Ad
+
+The following industry standard banner sizes are supported:
+
+<pre>
+BannerAd.AD_SIZE_BANNER_320x50
+BannerAd.AD_SIZE_MREC_300x250
+BannerAd.AD_SIZE_LEADERBOARD_728x90
+</pre>
+
+Make sure to implement the `BannerAdListener` interface. E.g.
+
+<pre>
+class _MyAppState extends State<MyApp>
+    implements BannerAdListener
+</pre>
+
+Declare/Instantiate `BannerAd`
+
+<pre>
+BannerAd _bannerAd = new BannerAd(); 
+
+// Another way:
+BannerAd _bannerAd = BannerAd.from('optional-placement', BannerAd.AD_SIZE_BANNER_320x50, myRewardedAdListener, false);
+</pre>
+
+### Add BannerAd to the UI
+
+Add the BannerAd to your Scaffold or UI hierarchy:
+
+<pre>
+_bannerAd.bannerAdListener = myBannerAdListener;    //set listener, if not already set
+_bannerAd.adSize = BannerAd.AD_SIZE_BANNER_320x50;  //set the banner ad size, if not already not
+_bannerAd.doAutoloadWhenCreated = true;  //displays the banner ad as soon as UI is initialized and do not need to call bannerAd.loadAd
+
+//Small banner ad example:
+Container(width: 320.0,  //explicitly set the physical container size appropriately
+          height: 50.0,
+          child: _bannerAd)
+
+//MREC banner ad example:
+Container(width: 300.0,  //explicitly set the physical container size appropriately
+          height: 250.0,
+          child: _mrecBannerAd)
+</pre>
+
+//optional targeting parameters
+Map targetingParams = Map();
+targetingParams["my-targeting-param1"] = "example value 1";
+targetingParams["my-targeting-param2"] = "example value 2";
+_bannerAd.targetingParams = targetingParams; //optional targeting params or simply omit if not needed
+
+_bannerAd.loadAd();  //fetches highest-paying mediation partner ad-fill
+</pre>
+
+When the a fill is received, the BannerAd will automatically display in the position where it was added to the UI and `onBannerAdLoaded` will be called.
+
+
