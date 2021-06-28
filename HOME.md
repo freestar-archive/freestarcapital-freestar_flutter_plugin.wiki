@@ -150,7 +150,8 @@ Container(width: 300.0,  //explicitly set the physical container size appropriat
           child: _mrecBannerAd)
 </pre>
 
-//optional targeting parameters
+Banner ad also supports optional targeting parameters:
+<pre>
 Map targetingParams = Map();
 targetingParams["my-targeting-param1"] = "example value 1";
 targetingParams["my-targeting-param2"] = "example value 2";
