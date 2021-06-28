@@ -162,4 +162,63 @@ _bannerAd.loadAd();  //fetches highest-paying mediation partner ad-fill
 
 When the a fill is received, the BannerAd will automatically display in the position where it was added to the UI and `onBannerAdLoaded` will be called.
 
+### Native Ad
+
+Native Ads are supported.  Out of the box, native ads support two general sizes:
+<pre>
+NativeAd.NATIVE_TEMPLATE_SMALL    AND
+NativeAd.NATIVE_TEMPLATE_MEDIUM
+</pre>
+
+Make sure to implement the `NativeAdListener` interface. E.g.
+
+<pre>
+class _MyAppState extends State<MyApp>
+    implements NativeAdListener
+</pre>
+
+Declare/Instantiate `NativeAd`
+
+<pre>
+NativeAd _nativeAd = new NativeAd(); 
+
+// Another way:
+NativeAd _nativeAd = NativeAd.from('optional-placement', NativeAd.NATIVE_TEMPLATE_SMALL, myNativeAdListener, false);
+
+//The last parameter is `doAutoloadWhenCreated` (see below for reference)
+</pre>
+
+### Add NativeAd to the UI
+
+Add the NativeAd to your Scaffold or UI hierarchy:
+
+<pre>
+_nativeAd.nativeAdListener = myNativeAdListener;    //set listener, if not already set
+_nativeAd.adSize = NativeAd.NATIVE_TEMPLATE_SMALL;  //set the native ad size, if not already not
+_nativeAd.doAutoloadWhenCreated = true;  //displays the native ad as soon as UI is initialized and do not need to call nativeAd.loadAd
+
+//small template native ad example:
+Container(width: window.physicalSize.width,  //fullscreen width
+          height: 100.0,  //100.0 is the small native ad height
+          child: _smallNativeAd)
+
+//MREC banner ad example:
+Container(width: window.physicalSize.width,  //fullscreen width
+          height: 350.0,  //350.0 is the medium native ad height
+          child: _mediumNativeAd)
+</pre>
+
+Native ad also supports optional targeting parameters:
+<pre>
+Map targetingParams = Map();
+targetingParams["my-targeting-param1"] = "example value 1";
+targetingParams["my-targeting-param2"] = "example value 2";
+_nativeAd.targetingParams = targetingParams; //optional targeting params or simply omit if not needed
+
+_nativeAd.loadAd();  //fetches highest-paying mediation partner ad-fill
+</pre>
+
+When the a fill is received, the NativeAd will automatically display in the position where it was added to the UI and `onNativeAdLoaded` will be called.
+
+
 
