@@ -126,6 +126,8 @@ BannerAd _bannerAd = new BannerAd();
 
 // Another way:
 BannerAd _bannerAd = BannerAd.from('optional-placement', BannerAd.AD_SIZE_BANNER_320x50, myRewardedAdListener, false);
+
+//The last parameter is `doAutoloadWhenCreated` (see below for reference)
 </pre>
 
 ### Add BannerAd to the UI
