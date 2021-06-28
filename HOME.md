@@ -104,7 +104,7 @@ _rewardedAd.showAd();  //Display fullscreen Rewarded ad
 
 ### Banner Ad
 
-The following industry standard banner sizes are supported:
+The following banner ad sizes are supported:
 
 <pre>
 BannerAd.AD_SIZE_BANNER_320x50
