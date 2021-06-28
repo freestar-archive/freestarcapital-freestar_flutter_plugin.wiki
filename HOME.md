@@ -58,10 +58,10 @@ targetingParams["my-targeting-param1"] = "example value 1";
 targetingParams["my-targeting-param2"] = "example value 2";
 _interstitialAd.targetingParams = targetingParams; //optional targeting params or simply omit if not needed
 
-_interstitialAd.loadAd();
+_interstitialAd.loadAd();  //fetches highest-paying mediation partner ad-fill
 </pre>
 
 When you receive the `onInterstitialLoaded` callback, the interstitial ad is ready to be shown:
 <pre>
-_interstitialAd.showAd();
+_interstitialAd.showAd();  //Display fullscreen interstitial ad
 </pre>
