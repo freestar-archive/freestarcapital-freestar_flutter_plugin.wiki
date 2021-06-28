@@ -97,10 +97,18 @@ _rewardedAd.loadAd();  //fetches highest-paying mediation partner ad-fill
 </pre>
 
 When you receive the `onRewardedAdLoaded` callback, the Rewarded ad is ready to be shown:
+
 <pre>
-_rewardedAd.showAd();  //Display fullscreen Rewarded ad
+
+//secret - the secret string you want to secure your reward with
+//userId - your user id string.  can use empty string ""
+//rewardType - can be "Gold" or "Coins" or whatever your virtual currency may be!
+//rewardAmount - whatever string amount your user will be rewarded with
+
+_rewardedAd.showAd("my-secret-12345", "myUserId-12345", "V-Bucks", "100");  //Display fullscreen Rewarded ad
 </pre>
 
+When `onRewardedAdCompleted` is called, this indicates the user has completed viewing the fullscreen rewarded to the end.
 
 ### Banner Ad
 
