@@ -49,7 +49,7 @@ InterstitialAd _interstitialAd = new InterstitialAd();
 InterstitialAd _interstitialAd = InterstitialAd.from('optional-placement', myInterstitialAdListener); 
 
 // Loading
-_interstitialAd.interstitialAdListener = myInterstitialAdListener; //if not already set
+_interstitialAd.interstitialAdListener = myInterstitialAdListener; //if not already set, do so before calling loadAd
 _interstitialAd.placement = 'optional-placement';  //optional placement or simply omit if not needed
 
 //optional targeting parameters
@@ -61,7 +61,42 @@ _interstitialAd.targetingParams = targetingParams; //optional targeting params o
 _interstitialAd.loadAd();  //fetches highest-paying mediation partner ad-fill
 </pre>
 
-When you receive the `onInterstitialLoaded` callback, the interstitial ad is ready to be shown:
+When you receive the `onInterstitialAdLoaded` callback, the interstitial ad is ready to be shown:
 <pre>
 _interstitialAd.showAd();  //Display fullscreen interstitial ad
+</pre>
+
+### Rewarded Ad (Fullscreen ad)
+
+Make sure to implement the `RewardedAdListener` interface. E.g.
+
+<pre>
+class _MyAppState extends State<MyApp>
+    implements RewardedAdListener, InterstitialAdListener
+</pre>
+
+Declare/Instantiate `RewardedAd`
+
+<pre>
+RewardedAd _rewardedAd = new RewardedAd(); 
+
+// Another way:
+RewardedAd _rewardedAd = RewardedAd.from('optional-placement', myRewardedAdListener); 
+
+// Loading
+_rewardedAd.rewardedAdListener = myRewardedAdListener; //if not already set, do so before calling loadAd
+_rewardedAd.placement = 'optional-placement';  //optional placement or simply omit if not needed
+
+//optional targeting parameters
+Map targetingParams = Map();
+targetingParams["my-targeting-param1"] = "example value 1";
+targetingParams["my-targeting-param2"] = "example value 2";
+_rewardedAd.targetingParams = targetingParams; //optional targeting params or simply omit if not needed
+
+_rewardedAd.loadAd();  //fetches highest-paying mediation partner ad-fill
+</pre>
+
+When you receive the `onRewardedAdLoaded` callback, the Rewarded ad is ready to be shown:
+<pre>
+_rewardedAd.showAd();  //Display fullscreen Rewarded ad
 </pre>
