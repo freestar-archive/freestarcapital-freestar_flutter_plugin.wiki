@@ -31,7 +31,7 @@ if (defaultTargetPlatform == TargetPlatform.android) {
 }
 </pre>
 
-### Interstitial Ads (Fullscreen ads)
+### Interstitial Ad (Fullscreen ad)
 
 Make sure to implement the `InterstitialAdListener` interface. E.g.
 
