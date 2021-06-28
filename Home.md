@@ -1,0 +1,65 @@
+Welcome to the freestar_flutter_plugin wiki!
+
+Add Freestar Ads Mediation to your Flutter app.  Supported on Android.  iOS coming soon.
+
+# Getting Started
+
+Follow these steps to integrate Freestar Flutter plugin package into your Flutter app.  First will be Dart setup.  Android and iOS sub-sections will follow. 
+
+## Dart Setup 
+
+### Initialize Freestar
+
+<pre>
+import 'package:freestar_flutter_plugin/freestar_flutter_plugin.dart';
+</pre>
+
+In your `initState` method, setup Freestar with the following test keys:
+
+<pre>
+FreestarFlutterPlugin.enableLogging(true);        //set false for production
+FreestarFlutterPlugin.enableTestMode(true);       //set false for production
+FreestarFlutterPlugin.enablePartnerChooser(true); //set false for production
+
+if (defaultTargetPlatform == TargetPlatform.android) {
+  FreestarFlutterPlugin.init("XqjhRR"); //Android Test Key
+} else if (defaultTargetPlatform == TargetPlatform.iOS) {
+  FreestarFlutterPlugin.init("P8RIA3");  //iOS Test Key
+}
+</pre>
+
+### Interstitial Ads (Fullscreen ads)
+
+Make sure to implement the `InterstitialAdListener` interface. E.g.
+
+<pre>
+class _MyAppState extends State<MyApp>
+    implements InterstitialAdListener
+</pre>
+
+Declare/Instantiate `InterstitialAd`
+
+<pre>
+InterstitialAd _interstitialAd = new InterstitialAd(); 
+
+// Another way:
+InterstitialAd _interstitialAd = InterstitialAd.from('optional-placement', myInterstitialAdListener); 
+
+// Loading
+_interstitialAd.interstitialAdListener = myInterstitialAdListener; //if not already set
+_interstitialAd.placement = 'optional-placement';  //if not already set
+
+//optional targeting parameters
+Map targetingParams = Map();
+targetingParams["my-targeting-param1"] = "example value 1";
+targetingParams["my-targeting-param2"] = "example value 2";
+_interstitialAd.targetingParams = targetingParams; //optional
+
+_interstitialAd.loadAd();
+</pre>
+
+
+
+
+
+
