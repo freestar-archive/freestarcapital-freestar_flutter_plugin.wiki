@@ -4,7 +4,7 @@ Add Freestar Ads Mediation to your Flutter app.  Supported on Android.  iOS comi
 
 # Getting Started
 
-Follow these steps to integrate Freestar Flutter plugin (`freestar_flutter_plugin`) package into your Flutter app.  First will be Dart setup.  Android and iOS sub-sections will follow. 
+Follow these steps to integrate Freestar Flutter plugin (`freestar_flutter_plugin`) package into your Flutter app.  The first step will be Dart setup.  The Android and iOS sub-sections will follow. 
 
 ## Dart Setup
 
