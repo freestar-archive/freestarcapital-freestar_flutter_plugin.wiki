@@ -11,7 +11,9 @@ A great way to become familiar with Freestar mediation ads is to run the sample.
 2) Connect an Android device to your computer.
 
 3) `git clone https://github.com/freestarcapital/freestar_flutter_plugin`
+
 `cd freestar_flutter_plugin/example`
+
 `flutter run `   
 
 **Note**: Criteo test ads are showing blanks right now, so be sure to de-select `Criteo` from the partner chooser dialog.
