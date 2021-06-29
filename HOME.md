@@ -249,7 +249,9 @@ When the a fill is received, the NativeAd will automatically display in the posi
 
 ## Android Setup
 
-Add this [section](https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Android#androidmanifestxml) to your app AndroidManifest.xml.  More specifically, just the `meta-data` tags.  When done, you may run your Flutter app on a connected Android device!
+Add this [section](https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Android#androidmanifestxml) to your app AndroidManifest.xml.  More specifically, just the `meta-data` tags.  Using our example, this would be the path of the file to edit: `freestar_flutter_plugin/example/android/app/src/main/AndroidManifest.xml`
+
+When done, you may run your Flutter app on a connected Android device!
 
 # Summary 
 
