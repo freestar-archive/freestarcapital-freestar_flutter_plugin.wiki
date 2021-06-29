@@ -10,7 +10,7 @@ A great way to become familiar with Freestar mediation ads is to run the sample.
 
 2) Connect an Android device to your computer.
 
-3) Open command-shell or terminal window:
+3) Open command-shell or terminal window and:
 
 `git clone https://github.com/freestarcapital/freestar_flutter_plugin`
 
