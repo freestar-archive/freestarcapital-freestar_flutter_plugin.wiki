@@ -4,7 +4,7 @@ Add Freestar Ads Mediation to your Flutter app.  Supported on Android.  iOS comi
 
 # Run our sample
 
-A great way to become familiar with Freestar mediation ads is to run our sample app.
+A great way to become familiar with Freestar mediation is to run our sample app.
 
 1) First step: install the Flutter development environment by Google!
 
