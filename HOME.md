@@ -135,7 +135,7 @@ The following banner ad sizes are supported:
 <pre>
 BannerAd.AD_SIZE_BANNER_320x50
 BannerAd.AD_SIZE_MREC_300x250
-BannerAd.AD_SIZE_LEADERBOARD_728x90
+BannerAd.AD_SIZE_LEADERBOARD_728x90   (for tablet devices)
 </pre>
 
 Make sure to implement the `BannerAdListener` interface. E.g.
