@@ -51,7 +51,7 @@ if (defaultTargetPlatform == TargetPlatform.android) {
 
 ### Interstitial Ad (Fullscreen ad)
 
-Make sure to implement the `InterstitialAdListener` interface. E.g.
+Make sure to implement the `InterstitialAdListener` interface.  For example:
 
 <pre>
 class _MyAppState extends State<MyApp>
@@ -86,7 +86,7 @@ _interstitialAd.showAd();  //Display fullscreen interstitial ad
 
 ### Rewarded Ad (Fullscreen ad)
 
-Make sure to implement the `RewardedAdListener` interface. E.g.
+Make sure to implement the `RewardedAdListener` interface.  For example:
 
 <pre>
 class _MyAppState extends State<MyApp>
@@ -138,7 +138,7 @@ BannerAd.AD_SIZE_MREC_300x250
 BannerAd.AD_SIZE_LEADERBOARD_728x90   (for tablet devices)
 </pre>
 
-Make sure to implement the `BannerAdListener` interface. E.g.
+Make sure to implement the `BannerAdListener` interface.  For example:
 
 <pre>
 class _MyAppState extends State<MyApp>
@@ -196,7 +196,7 @@ NativeAd.NATIVE_TEMPLATE_SMALL    AND
 NativeAd.NATIVE_TEMPLATE_MEDIUM
 </pre>
 
-Make sure to implement the `NativeAdListener` interface. E.g.
+Make sure to implement the `NativeAdListener` interface.  For example:
 
 <pre>
 class _MyAppState extends State<MyApp>
