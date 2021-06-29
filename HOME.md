@@ -223,12 +223,12 @@ _nativeAd.nativeAdListener = myNativeAdListener;    //set listener, if not alrea
 _nativeAd.adSize = NativeAd.NATIVE_TEMPLATE_SMALL;  //set the native ad size, if not already not
 _nativeAd.doAutoloadWhenCreated = true;  //displays the native ad as soon as UI is initialized and do not need to call nativeAd.loadAd
 
-//small template native ad example:
+//Small template native ad example:
 Container(width: window.physicalSize.width,  //fullscreen width
           height: 100.0,  //100.0 is the small native ad height
           child: _smallNativeAd)
 
-//MREC banner ad example:
+//Medium template native ad example:
 Container(width: window.physicalSize.width,  //fullscreen width
           height: 350.0,  //350.0 is the medium native ad height
           child: _mediumNativeAd)
