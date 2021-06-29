@@ -2,6 +2,20 @@ Welcome to the freestar_flutter_plugin wiki!
 
 Add Freestar Ads Mediation to your Flutter app.  Supported on Android.  iOS coming soon.
 
+# Run our sample
+
+A great way to become familiar with Freestar mediation ads is to run the sample.
+
+1) First step: install the Flutter development environment by Google!
+
+2) Connect an Android device to your computer.
+
+3) `git clone https://github.com/freestarcapital/freestar_flutter_plugin`
+`cd freestar_flutter_plugin/example`
+`flutter run `   
+
+**Note**: Criteo test ads are showing blanks right now, so be sure to de-select `Criteo` from the partner chooser dialog.
+
 # Getting Started
 
 Follow these steps to integrate Freestar Flutter plugin (`freestar_flutter_plugin`) package into your Flutter app.  The first step will be Dart setup.  The Android and iOS sub-sections will follow. 
