@@ -22,7 +22,7 @@ A great way to become familiar with Freestar mediation is to run our sample app.
 
 # Getting Started
 
-Follow these steps to integrate Freestar Flutter plugin (`freestar_flutter_plugin`) package into your Flutter app.  The first step will be Dart setup.  The Android and iOS sub-sections will follow. 
+Follow these steps to integrate Freestar Flutter plugin (`freestar_flutter_plugin`) package into your Flutter app.  The first step will be Dart setup.  The Android and iOS(coming soon) sub-sections will follow. 
 
 ## Dart Setup
 
