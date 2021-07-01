@@ -18,8 +18,6 @@ A great way to become familiar with Freestar mediation is to run our sample app.
 
 `flutter run `   
 
-**Note**: Criteo test ads are showing blanks right now, so be sure to de-select `Criteo` from the partner chooser dialog.
-
 # Getting Started
 
 Follow these steps to integrate Freestar Flutter plugin (`freestar_flutter_plugin`) package into your Flutter app.  The first step will be Dart setup.  The Android and (iOS coming soon) sub-sections will follow. 
