@@ -20,7 +20,7 @@ A great way to become familiar with Freestar mediation is to run our sample app.
 
 # Getting Started
 
-Follow these steps to integrate Freestar Flutter plugin (`freestar_flutter_plugin`) package into your Flutter app.  The first step will be Dart setup.  The Android and (iOS coming soon) sub-sections will follow. 
+Follow these steps to integrate Freestar Flutter plugin (`freestar_flutter_plugin`) package into your Flutter app.  The first step will be Dart setup.  The Android and iOS sub-sections will follow. 
 
 ## Dart Setup
 
@@ -250,6 +250,66 @@ When the a fill is received, the NativeAd will automatically display in the posi
 Add this [section](https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Android#androidmanifestxml) to your app AndroidManifest.xml.  More specifically, just the `meta-data` tags.  Using our example, the path would be: `freestar_flutter_plugin/example/android/app/src/main/AndroidManifest.xml`
 
 When done, you may run your Flutter app on a connected Android device!
+
+## iOS Setup
+
+The `flutter build ios` command in the terminal will generate an Xcode project from your Flutter app. The generated folder (`example/ios`) in this repo will include:
+
+* An `.xcworkspace` file
+* An `.xcproject` file
+* A `{YOUR_APP_NAME}` folder containing generated native code
+* A `Podfile` file
+* A `Podfile.lock` file
+* A `Pods` folder
+
+The last three relate to the [CocoaPods](https://cocoapods.org) system, used both by Flutter and by Freestar to manage iOS library dependencies. To complete the setup, you will need to edit the `Podfile` with the following changes:
+
+1. Specify the iOS version: `platform :ios, '10.0'`. This is the minimum supported version. Freestar supports iOS 10.0 and above.
+2. In the `target '{YOUR_APP_NAME}'` section, list the adversing partners from which you would like to see ads:
+```
+  pod 'FreestarAds-AdColony', '~> 4.0'
+  pod 'FreestarAds-AppLovin', '~> 4.0'
+  pod 'FreestarAds-Mopub', '~> 4.0'
+  pod 'FreestarAds-Googleadmob', '~> 3.0'
+  pod 'FreestarAds-Tapjoy', '~> 4.0'
+  pod 'FreestarAds-Unity', '~> 5.0'
+  pod 'FreestarAds-Vungle', '~> 4.0'
+  pod 'FreestarAds-Amazon', '~> 3.0'
+  pod 'FreestarAds-Google', '~> 4.0'
+  pod 'FreestarAds-Criteo', '~> 2.0'
+  pod 'FreestarAds-GAM', '~> 2.0'
+  pod 'FreestarAds-Nimbus', '~> 2.0'
+  pod 'FreestarAds-TAM', '~> 1.0'
+```
+
+Once you made the changes, save the `Podfile`, enter the `ios` directory in the terminal, and re-run `pod install`. Then open the `{YOUR_APP_NAME}.xcworkspace` file with Xcode.
+
+The generated project will include an `Info.plist` file. If, when editing your `Podfile` (see above), you included either `FreestarAds-Googleadmob` or `FreestarAds-GAM` in the partner list, you will need to add your Google Application Identifier (received from Google) to the `Info.plist`; the app will not function without this:
+
+```
+<key>GADApplicationIdentifier</key>
+<string>ca-app-pub-3940256099942544~1458002511</string>
+```
+
+There are also two flags that you can add to the plist to aid in development. To see test ads:
+```
+<key>CHP_TEST_ADS</key>
+<string>enable</string>
+```
+
+Test ads do not generate revenue, remove this flag before submitting the app to the App Store.
+
+To generate detailed logging from the Freestar SDK:
+```
+<key>CHP_LOGGING_ENABLE</key>
+<string>true</string>
+```
+
+<blockquote>
+❗⚠Warning: For both performance and security reasons, it is not advisable to have detailed logging in production apps. Remove the flag in the Info.plist before submitting to the App Store.
+</blockquote>
+
+When done, you may run your Flutter app on a connected iOS device!
 
 # Summary 
 
