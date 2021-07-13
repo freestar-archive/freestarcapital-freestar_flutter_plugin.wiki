@@ -1,6 +1,6 @@
 Welcome to the freestar_flutter_plugin wiki!
 
-Add Freestar Ads Mediation to your Flutter app.  Supported on Android.  iOS coming soon.
+Add Freestar Ads Mediation to your Flutter app.  Supported on Android and iOS platforms.
 
 # Run our sample
 
