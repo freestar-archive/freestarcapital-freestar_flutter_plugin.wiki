@@ -253,7 +253,7 @@ When done, you may run your Flutter app on a connected Android device!
 
 ### Android Proguard
 
-When creating a release version of the Android app, make sure to use our <a href="https://github.com/freestarcapital/freestar_flutter_plugin/blob/main/example/android/app/proguard-rules.pro">proguard-rules.pro</a> from our flutter sample ads app.
+When creating a release version of your Android app, make sure to use our <a href="https://github.com/freestarcapital/freestar_flutter_plugin/blob/main/example/android/app/proguard-rules.pro">proguard-rules.pro</a> from our flutter sample ads app.
 
 ### Android plugin dependencies
 
