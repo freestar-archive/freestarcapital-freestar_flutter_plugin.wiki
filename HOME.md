@@ -251,6 +251,14 @@ Add this [section](https://github.com/freestarcapital/SDK_documentation_Android/
 
 When done, you may run your Flutter app on a connected Android device!
 
+### Android Proguard
+
+When creating a release version of the Android app, make sure to use our <a href="https://github.com/freestarcapital/freestar_flutter_plugin/blob/main/example/android/app/proguard-rules.pro">proguard-rules.pro</a> from our flutter sample ads app.
+
+### Android plugin dependencies
+
+See our plugin gradle dependencies <a href="https://github.com/freestarcapital/freestar_flutter_plugin/blob/main/android/build.gradle">here</a>
+
 ## iOS Setup
 
 The `flutter build ios` command in the terminal will generate an Xcode project from your Flutter app. The generated folder (`example/ios`) in this repo will include:
