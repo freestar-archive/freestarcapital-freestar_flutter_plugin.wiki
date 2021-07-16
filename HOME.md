@@ -1,4 +1,4 @@
-Welcome to the freestar_flutter_plugin wiki!
+# Welcome to the freestar_flutter_plugin wiki!
 
 The latest version of our plugin can be found <a href="https://pub.dev/packages/freestar_flutter_plugin">here</a>.
 
