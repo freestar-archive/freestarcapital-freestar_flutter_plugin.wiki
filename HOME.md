@@ -1,5 +1,7 @@
 Welcome to the freestar_flutter_plugin wiki!
 
+The latest version of our plugin can be found <a href="https://pub.dev/packages/freestar_flutter_plugin">here</a>.
+
 Add Freestar Ads Mediation to your Flutter app.  Supported on Android and iOS platforms.
 
 # Run our sample
