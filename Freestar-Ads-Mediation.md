@@ -1,1 +1,2 @@
-## https://github.com/freestarcapital/SDK_documentation_Android/wiki
+
+## See our main documentation pages for <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki">Android</a> and <a href="https://github.com/freestarcapital/SDK_documentation_ios/wiki">iOS</a>
