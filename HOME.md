@@ -8,9 +8,9 @@ Add Freestar Ads Mediation to your Flutter app.  Supported on Android and iOS pl
 
 A great way to become familiar with Freestar mediation is to run our sample app.
 
-1) First step: install the Flutter development environment by Google!
+1) If not already done so, install the <a href="https://flutter.dev/">Flutter development environment by Google!</a>
 
-2) Connect an Android device to your computer.
+2) Connect an Android device to your computer.  (Don't worry, the plugin also supports iOS!)
 
 3) Open command-shell or terminal window and:
 
@@ -43,7 +43,7 @@ import 'package:freestar_flutter_plugin/freestar_flutter_plugin.dart';
 
 In your `initState` method, setup Freestar with the following test keys:
 
-<pre>
+```
 FreestarFlutterPlugin.enableLogging(true);        //set false for production
 FreestarFlutterPlugin.enableTestMode(true);       //set false for production
 FreestarFlutterPlugin.enablePartnerChooser(true); //set false for production
@@ -53,20 +53,20 @@ if (defaultTargetPlatform == TargetPlatform.android) {
 } else if (defaultTargetPlatform == TargetPlatform.iOS) {
   FreestarFlutterPlugin.init("P8RIA3");  //iOS Test Key
 }
-</pre>
+```
 
 ### Interstitial Ad (Fullscreen ad)
 
 Make sure to implement the `InterstitialAdListener` interface.  For example:
 
-<pre>
+```
 class _MyAppState extends State<MyApp>
     implements InterstitialAdListener
-</pre>
+```
 
 Declare/Instantiate `InterstitialAd`
 
-<pre>
+```
 InterstitialAd _interstitialAd = new InterstitialAd(); 
 
 // Another way:
@@ -83,25 +83,25 @@ targetingParams["my-targeting-param2"] = "example value 2";
 _interstitialAd.targetingParams = targetingParams; //optional targeting params or simply omit if not needed
 
 _interstitialAd.loadAd();  //fetches highest-paying mediation partner ad-fill
-</pre>
+```
 
 When you receive the `onInterstitialAdLoaded` callback, the interstitial ad is ready to be shown:
-<pre>
+```
 _interstitialAd.showAd();  //Display fullscreen interstitial ad
-</pre>
+```
 
 ### Rewarded Ad (Fullscreen ad)
 
 Make sure to implement the `RewardedAdListener` interface.  For example:
 
-<pre>
+```
 class _MyAppState extends State<MyApp>
     implements RewardedAdListener
-</pre>
+```
 
 Declare/Instantiate `RewardedAd`
 
-<pre>
+```
 RewardedAd _rewardedAd = new RewardedAd(); 
 
 // Another way:
@@ -118,11 +118,11 @@ targetingParams["my-targeting-param2"] = "example value 2";
 _rewardedAd.targetingParams = targetingParams; //optional targeting params or simply omit if not needed
 
 _rewardedAd.loadAd();  //fetches highest-paying mediation partner ad-fill
-</pre>
+```
 
 When you receive the `onRewardedAdLoaded` callback, the Rewarded ad is ready to be shown:
 
-<pre>
+```
 
 //secret - the secret string you want to secure your reward with
 //userId - your user id string.  can use empty string ""
@@ -130,7 +130,7 @@ When you receive the `onRewardedAdLoaded` callback, the Rewarded ad is ready to 
 //rewardAmount - whatever string amount your user will be rewarded with
 
 _rewardedAd.showAd("my-secret-12345", "myUserId-12345", "V-Bucks", "100");  //Display fullscreen Rewarded ad
-</pre>
+```
 
 When `onRewardedAdCompleted` is called, this indicates the user has completed viewing the fullscreen rewarded to the end.
 
@@ -138,7 +138,7 @@ When `onRewardedAdCompleted` is called, this indicates the user has completed vi
 
 The following banner ad sizes are supported:
 
-<pre>
+```
 BannerAd.AD_SIZE_BANNER_320x50
 BannerAd.AD_SIZE_MREC_300x250
 BannerAd.AD_SIZE_LEADERBOARD_728x90   (for tablet devices)
@@ -146,27 +146,27 @@ BannerAd.AD_SIZE_LEADERBOARD_728x90   (for tablet devices)
 
 Make sure to implement the `BannerAdListener` interface.  For example:
 
-<pre>
+```
 class _MyAppState extends State<MyApp>
     implements BannerAdListener
-</pre>
+```
 
 Declare/Instantiate `BannerAd`
 
-<pre>
+```
 BannerAd _bannerAd = new BannerAd(); 
 
 // Another way:
 BannerAd _bannerAd = BannerAd.from('optional-placement', BannerAd.AD_SIZE_BANNER_320x50, myRewardedAdListener, false);
 
 //The last parameter is `doAutoloadWhenCreated` (see below for reference)
-</pre>
+```
 
 ### Add BannerAd to your UI
 
 Add the BannerAd to your Scaffold or UI hierarchy:
 
-<pre>
+```
 _bannerAd.bannerAdListener = myBannerAdListener;    //set listener, if not already set
 _bannerAd.adSize = BannerAd.AD_SIZE_BANNER_320x50;  //set the banner ad size, if not already not
 _bannerAd.doAutoloadWhenCreated = true;  //displays the banner ad as soon as UI is initialized and do not need to call bannerAd.loadAd
@@ -180,51 +180,51 @@ Container(width: 320.0,  //explicitly set the physical container size appropriat
 Container(width: 300.0,  //explicitly set the physical container size appropriately
           height: 250.0,
           child: _mrecBannerAd)
-</pre>
+```
 
 Banner ad also supports optional targeting parameters:
-<pre>
+```
 Map targetingParams = Map();
 targetingParams["my-targeting-param1"] = "example value 1";
 targetingParams["my-targeting-param2"] = "example value 2";
 _bannerAd.targetingParams = targetingParams; //optional targeting params or simply omit if not needed
 
 _bannerAd.loadAd();  //fetches highest-paying mediation partner ad-fill
-</pre>
+```
 
 When the a fill is received, the BannerAd will automatically display in the position where it was added to the UI and `onBannerAdLoaded` will be called.
 
 ### Native Ad
 
 Native Ads are supported.  Out of the box, native ads support two general sizes:
-<pre>
+```
 NativeAd.NATIVE_TEMPLATE_SMALL    AND
 NativeAd.NATIVE_TEMPLATE_MEDIUM
-</pre>
+```
 
 Make sure to implement the `NativeAdListener` interface.  For example:
 
-<pre>
+```
 class _MyAppState extends State<MyApp>
     implements NativeAdListener
-</pre>
+```
 
 Declare/Instantiate `NativeAd`
 
-<pre>
+```
 NativeAd _nativeAd = new NativeAd(); 
 
 // Another way:
 NativeAd _nativeAd = NativeAd.from('optional-placement', NativeAd.NATIVE_TEMPLATE_SMALL, myNativeAdListener, false);
 
 //The last parameter is `doAutoloadWhenCreated` (see below for reference)
-</pre>
+```
 
 ### Add NativeAd to your UI
 
 Add the NativeAd to your Scaffold or UI hierarchy:
 
-<pre>
+```
 _nativeAd.nativeAdListener = myNativeAdListener;    //set listener, if not already set
 _nativeAd.adSize = NativeAd.NATIVE_TEMPLATE_SMALL;  //set the native ad size, if not already not
 _nativeAd.doAutoloadWhenCreated = true;  //displays the native ad as soon as UI is initialized and do not need to call nativeAd.loadAd
@@ -238,17 +238,17 @@ Container(width: window.physicalSize.width,  //fullscreen width
 Container(width: window.physicalSize.width,  //fullscreen width
           height: 350.0,  //350.0 is the medium native ad height
           child: _mediumNativeAd)
-</pre>
+```
 
 Native ad also supports optional targeting parameters:
-<pre>
+```
 Map targetingParams = Map();
 targetingParams["my-targeting-param1"] = "example value 1";
 targetingParams["my-targeting-param2"] = "example value 2";
 _nativeAd.targetingParams = targetingParams; //optional targeting params or simply omit if not needed
 
 _nativeAd.loadAd();  //fetches highest-paying mediation partner ad-fill
-</pre>
+```
 
 When the a fill is received, the NativeAd will automatically display in the position where it was added to the UI and `onNativeAdLoaded` will be called.
 
