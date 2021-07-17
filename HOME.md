@@ -132,7 +132,7 @@ When you receive the `onRewardedAdLoaded` callback, the Rewarded ad is ready to 
 _rewardedAd.showAd("my-secret-12345", "myUserId-12345", "V-Bucks", "100");  //Display fullscreen Rewarded ad
 ```
 
-When `onRewardedAdCompleted` is called, this indicates the user has completed viewing the fullscreen rewarded to the end.
+When 'onRewardedAdCompleted' is called, this indicates the user has completed viewing the fullscreen rewarded to the end.
 
 ### Banner Ad
 
@@ -142,7 +142,7 @@ The following banner ad sizes are supported:
 BannerAd.AD_SIZE_BANNER_320x50
 BannerAd.AD_SIZE_MREC_300x250
 BannerAd.AD_SIZE_LEADERBOARD_728x90   (for tablet devices)
-</pre>
+```
 
 Make sure to implement the `BannerAdListener` interface.  For example:
 
