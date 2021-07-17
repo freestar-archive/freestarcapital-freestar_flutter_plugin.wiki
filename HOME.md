@@ -14,11 +14,17 @@ A great way to become familiar with Freestar mediation is to run our sample app.
 
 3) Open command-shell or terminal window and:
 
-`git clone https://github.com/freestarcapital/freestar_flutter_plugin`
+```
+git clone https://github.com/freestarcapital/freestar_flutter_plugin
+```
 
-`cd freestar_flutter_plugin/example`
+```
+cd freestar_flutter_plugin/example
+```
 
-`flutter run `   
+```
+flutter run
+```
 
 # Getting Started
 
