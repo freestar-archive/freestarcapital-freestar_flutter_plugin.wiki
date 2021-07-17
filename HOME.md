@@ -31,11 +31,9 @@ Please take a look to see how easy it is to integrate Freestar mediation.
 
 ### Initialize Freestar
 
-<pre>
 ```
 import 'package:freestar_flutter_plugin/freestar_flutter_plugin.dart';
 ```
-</pre>
 
 In your `initState` method, setup Freestar with the following test keys:
 
