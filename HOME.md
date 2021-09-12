@@ -283,18 +283,19 @@ The last three relate to the [CocoaPods](https://cocoapods.org) system, used bot
 1. Specify the iOS version: `platform :ios, '10.0'`. This is the minimum supported version. Freestar supports iOS 10.0 and above.
 2. In the `target '{YOUR_APP_NAME}'` section, list the adversing partners from which you would like to see ads:
 ```
-  pod 'FreestarAds-AdColony', '~> 4.0'
-  pod 'FreestarAds-AppLovin', '~> 4.0'
-  pod 'FreestarAds-Mopub', '~> 4.0'
-  pod 'FreestarAds-Googleadmob', '~> 3.0'
-  pod 'FreestarAds-Tapjoy', '~> 4.0'
-  pod 'FreestarAds-Unity', '~> 5.0'
-  pod 'FreestarAds-Vungle', '~> 4.0'
-  pod 'FreestarAds-Google', '~> 4.0'
-  pod 'FreestarAds-Criteo', '~> 2.0'
-  pod 'FreestarAds-GAM', '~> 2.0'
-  pod 'FreestarAds-Nimbus', '~> 2.0'
-  pod 'FreestarAds-TAM', '~> 1.0'
+  pod 'FreestarAds-AdColony', '~> 5.0'
+  pod 'FreestarAds-AppLovin', '~> 5.0'
+  pod 'FreestarAds-Googleadmob', '~> 6.0'
+  pod 'FreestarAds-Tapjoy', '~> 5.0'
+  pod 'FreestarAds-Unity', '~> 6.0'
+  pod 'FreestarAds-Vungle', '~> 5.0'
+  pod 'FreestarAds-Google', '~> 5.0'
+  pod 'FreestarAds-Criteo', '~> 3.0'
+  pod 'FreestarAds-GAM', '~> 5.0'
+  pod 'FreestarAds-Mopub', '~> 5.0'
+  pod 'FreestarAds-Nimbus', '~> 3.0'
+  pod 'FreestarAds-TAM', '~> 2.0'
+  pod 'FreestarAds-Pangle', '~> 1.0'
 ```
 
 Once you made the changes, save the `Podfile`, enter the `ios` directory in the terminal, and re-run `pod install`. Then open the `{YOUR_APP_NAME}.xcworkspace` file with Xcode.
