@@ -281,7 +281,7 @@ The `flutter build ios` command in the terminal will generate an Xcode project f
 The last three relate to the [CocoaPods](https://cocoapods.org) system, used both by Flutter and by Freestar to manage iOS library dependencies. To complete the setup, you will need to edit the `Podfile` with the following changes:
 
 1. Specify the iOS version: `platform :ios, '10.0'`. This is the minimum supported version. Freestar supports iOS 10.0 and above.
-2. In the `target '{YOUR_APP_NAME}'` section, list the adversing partners from which you would like to see ads:
+2. In the `target '{YOUR_APP_NAME}'` section, list the advertsing partners from which you would like to see ads:
 ```
   pod 'FreestarAds-AdColony', '~> 5.0'
   pod 'FreestarAds-AppLovin', '~> 5.0'
@@ -295,6 +295,10 @@ The last three relate to the [CocoaPods](https://cocoapods.org) system, used bot
   pod 'FreestarAds-Nimbus', '~> 3.0'
   pod 'FreestarAds-TAM', '~> 2.0'
   pod 'FreestarAds-Pangle', '~> 1.0'
+  pod 'FreestarAds-Hyprmx', '~> 1.0'
+
+
+
 ```
 
 Once you made the changes, save the `Podfile`, enter the `ios` directory in the terminal, and re-run `pod install`. Then open the `{YOUR_APP_NAME}.xcworkspace` file with Xcode.
