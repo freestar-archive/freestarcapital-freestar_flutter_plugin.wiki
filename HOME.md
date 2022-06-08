@@ -280,24 +280,22 @@ The `flutter build ios` command in the terminal will generate an Xcode project f
 
 The last three relate to the [CocoaPods](https://cocoapods.org) system, used both by Flutter and by Freestar to manage iOS library dependencies. To complete the setup, you will need to edit the `Podfile` with the following changes:
 
-1. Specify the iOS version: `platform :ios, '10.0'`. This is the minimum supported version. Freestar supports iOS 10.0 and above.
+1. Specify the iOS version: `platform :ios, '11.0'`. This is the minimum supported version. Freestar supports iOS 10.0 and above.
 2. In the `target '{YOUR_APP_NAME}'` section, list the advertsing partners from which you would like to see ads:
 ```
-  pod 'FreestarAds-AdColony', '~> 5.0'
-  pod 'FreestarAds-AppLovin', '~> 5.0'
-  pod 'FreestarAds-Googleadmob', '~> 6.0'
-  pod 'FreestarAds-Tapjoy', '~> 5.0'
-  pod 'FreestarAds-Unity', '~> 6.0'
-  pod 'FreestarAds-Vungle', '~> 5.0'
-  pod 'FreestarAds-Criteo', '~> 3.0'
-  pod 'FreestarAds-GAM', '~> 5.0'
-  pod 'FreestarAds-Mopub', '~> 5.0'
-  pod 'FreestarAds-Nimbus', '~> 3.0'
-  pod 'FreestarAds-TAM', '~> 2.0'
-  pod 'FreestarAds-Pangle', '~> 1.0'
-  pod 'FreestarAds-Hyprmx', '~> 1.0'
-
-
+    pod 'FreestarAds-AdColony', '~> 5.2.0'
+    pod 'FreestarAds-AppLovin', '~> 5.3.0'
+    pod 'FreestarAds-Googleadmob', '~> 6.6.0'
+    pod 'FreestarAds-Tapjoy', '~> 5.1.0'
+    pod 'FreestarAds-Unity', '~> 6.1.0'
+    pod 'FreestarAds-Vungle', '~> 5.3.0'
+    pod 'FreestarAds-Google', '~> 5.1.0'
+    pod 'FreestarAds-Criteo', '~> 4.3.1.1'
+    pod 'FreestarAds-GAM', '~> 5.6.0'
+    pod 'FreestarAds-Nimbus', '~> 3.6.0'
+    pod 'FreestarAds-TAM', '~> 4.4.3.2'
+    pod 'FreestarAds-Pangle', '~> 1.2.0'
+    pod 'FreestarAds-Hyprmx', '~> 1.1.0'
 
 ```
 
