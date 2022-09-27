@@ -266,7 +266,7 @@ Add `android:exported="true"` to your `MainActivity` tag:
         &lt;activity
             android:exported="true"
             android:name=".MainActivity"
-            ....
+            ...
         &lt;/activity&gt;
 </pre>
 
