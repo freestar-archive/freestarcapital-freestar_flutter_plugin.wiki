@@ -257,17 +257,38 @@ When the a fill is received, the NativeAd will automatically display in the posi
 
 ### Modify Your Application's AndroidManifest.xml
 
-example/android/app/src/main/AndroidManifest.xml
+Add this [section](https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Android#androidmanifestxml) to your app AndroidManifest.xml.  More specifically, just the `meta-data` tags.  Using our example, the path would be: `freestar_flutter_plugin/example/android/app/src/main/AndroidManifest.xml`
+
 
 Add `android:exported="true"` to your `MainActivity` tag:
 
+<pre>
         <activity
             android:exported="true"
             android:name=".MainActivity"
             ....
         </activity>
+</pre>
 
-Add this [section](https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Android#androidmanifestxml) to your app AndroidManifest.xml.  More specifically, just the `meta-data` tags.  Using our example, the path would be: `freestar_flutter_plugin/example/android/app/src/main/AndroidManifest.xml`
+### Modify Your Application's app/build.gradle
+
+Using our example, the path would be: `freestar_flutter_plugin/example/android/app/build.gradle`
+
+Add the following `packagingOptions` to the `android` section:
+
+<pre>
+    android {
+  
+      ...
+ 
+      packagingOptions {
+        exclude("META-INF/*.kotlin_module")
+      }
+
+    }
+
+</pre>
+
 
 When done, you may run your Flutter app on a connected Android device!
 
