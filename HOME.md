@@ -280,7 +280,7 @@ For reference, please see our example AndroidManifext.xml
 
 Using our example, the path would be: `freestar_flutter_plugin/example/android/app/build.gradle`
 
-Add the following `packagingOptions` to the `android` section:
+Add the following `packagingOptions` to the `android` root section:
 
 <pre>
 
