@@ -263,11 +263,11 @@ Add this [section](https://github.com/freestarcapital/SDK_documentation_Android/
 Add `android:exported="true"` to your `MainActivity` tag:
 
 <pre>
-        <activity
+        &lt;activity
             android:exported="true"
             android:name=".MainActivity"
             ....
-        </activity>
+        &lt;/activity&gt;
 </pre>
 
 ### Modify Your Application's app/build.gradle
