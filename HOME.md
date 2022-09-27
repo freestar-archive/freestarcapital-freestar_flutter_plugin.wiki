@@ -257,18 +257,25 @@ When the a fill is received, the NativeAd will automatically display in the posi
 
 ### Modify Your Application's AndroidManifest.xml
 
-Add this [section](https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Android#androidmanifestxml) to your app AndroidManifest.xml.  More specifically, just the `meta-data` tags.  Using our example, the path would be: `freestar_flutter_plugin/example/android/app/src/main/AndroidManifest.xml`
+Using our example, the path would be: `freestar_flutter_plugin/example/android/app/src/main/AndroidManifest.xml`
+
+Add this [section](https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Android#androidmanifestxml) to your app AndroidManifest.xml.  More specifically, just the `meta-data` tags.  
 
 
 Add `android:exported="true"` to your `MainActivity` activity tag:
 
 <pre>
+
         &lt;activity
             android:exported="true"
             android:name=".MainActivity"
             ...
         &lt;/activity&gt;
+
 </pre>
+
+For reference, please see our example AndroidManifext.xml
+
 
 ### Modify Your Application's app/build.gradle
 
@@ -277,6 +284,7 @@ Using our example, the path would be: `freestar_flutter_plugin/example/android/a
 Add the following `packagingOptions` to the `android` section:
 
 <pre>
+
     android {
   
         ...
