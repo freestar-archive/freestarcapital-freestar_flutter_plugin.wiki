@@ -261,8 +261,7 @@ Using our example, the path would be: `freestar_flutter_plugin/example/android/a
 
 Add this [section](https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Android#androidmanifestxml) to your app AndroidManifest.xml.  More specifically, just the `meta-data` tags.  
 
-
-Add `android:exported="true"` to your `MainActivity` activity tag:
+Next, add `android:exported="true"` to your `MainActivity` activity tag:
 
 <pre>
 
