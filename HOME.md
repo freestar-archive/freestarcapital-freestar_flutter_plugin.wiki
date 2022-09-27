@@ -273,7 +273,7 @@ Next, add `android:exported="true"` to your `MainActivity` activity tag:
 
 </pre>
 
-For reference, please see our example AndroidManifext.xml
+For reference, please see our example [AndroidManifest.xml](https://github.com/freestarcapital/freestar_flutter_plugin/blob/main/example/android/app/src/main/AndroidManifest.xml)
 
 
 ### Modify Your Application's app/build.gradle
@@ -296,6 +296,7 @@ Add the following `packagingOptions` to the `android` root section:
 
 </pre>
 
+For reference, please see our example app [build.gradle](https://github.com/freestarcapital/freestar_flutter_plugin/blob/main/example/android/app/build.gradle)
 
 When done, you may run your Flutter app on a connected Android device!
 
