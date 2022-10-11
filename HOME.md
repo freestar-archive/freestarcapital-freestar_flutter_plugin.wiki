@@ -263,6 +263,8 @@ Using our example, the path would be: `freestar_flutter_plugin/example/android/a
 
 Add this [section](https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Android#androidmanifestxml) to your app AndroidManifest.xml.  More specifically, just the `meta-data` tags.  
 
+Make sure to add `android:networkSecurityConfig="@xml/network_security_config"` to the `application` tag property.
+
 Next, add `android:exported="true"` to your `MainActivity` activity tag:
 
 <pre>
