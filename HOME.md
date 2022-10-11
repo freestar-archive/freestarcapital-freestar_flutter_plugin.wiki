@@ -265,7 +265,7 @@ Add this [section](https://github.com/freestarcapital/SDK_documentation_Android/
 
 * Copy the `meta-data` tags  
 * Add `android:networkSecurityConfig="@xml/network_security_config"` to the `application` tag property.
-* Add `android:exported="true"` to your `MainActivity` activity tag:
+* Add `android:exported="true"` to your `MainActivity` activity tag (Your main launcher activity):
 
 <pre>
 
