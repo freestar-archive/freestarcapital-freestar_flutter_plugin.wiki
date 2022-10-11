@@ -257,7 +257,7 @@ When the a fill is received, the NativeAd will automatically display in the posi
 
 ## Android Setup
 
-### Modify Your Application's AndroidManifest.xml
+### Modify Your Application's `AndroidManifest.xml`
 
 Using our example, the path would be: `freestar_flutter_plugin/example/android/app/src/main/AndroidManifest.xml`
 
