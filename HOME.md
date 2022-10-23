@@ -53,7 +53,7 @@ FreestarFlutterPlugin.enablePartnerChooser(true); //set false for production
 if (defaultTargetPlatform == TargetPlatform.android) {
   FreestarFlutterPlugin.init("XqjhRR"); //Android Test Key
 } else if (defaultTargetPlatform == TargetPlatform.iOS) {
-  FreestarFlutterPlugin.init("P8RIA3");  //iOS Test Key
+  FreestarFlutterPlugin.init("XqjhRR");  //iOS Test Key
 }
 ```
 
@@ -328,19 +328,23 @@ The last three relate to the [CocoaPods](https://cocoapods.org) system, used bot
 1. Specify the iOS version: `platform :ios, '11.0'`. This is the minimum supported version. Freestar supports iOS 10.0 and above.
 2. In the `target '{YOUR_APP_NAME}'` section, list the advertsing partners from which you would like to see ads:
 ```
-    pod 'FreestarAds-AdColony', '~> 5.2.0'
-    pod 'FreestarAds-AppLovin', '~> 5.3.0'
-    pod 'FreestarAds-Googleadmob', '~> 6.6.0'
-    pod 'FreestarAds-Tapjoy', '~> 5.1.0'
-    pod 'FreestarAds-Unity', '~> 6.1.0'
-    pod 'FreestarAds-Vungle', '~> 5.3.0'
-    pod 'FreestarAds-Google', '~> 5.1.0'
-    pod 'FreestarAds-Criteo', '~> 4.3.1.1'
-    pod 'FreestarAds-GAM', '~> 5.6.0'
-    pod 'FreestarAds-Nimbus', '~> 3.6.0'
-    pod 'FreestarAds-TAM', '~> 4.4.3.2'
-    pod 'FreestarAds-Pangle', '~> 1.2.0'
-    pod 'FreestarAds-Hyprmx', '~> 1.1.0'
+  pod "FreestarAds-AdColony", "~> 4.7.2.1"
+  pod "FreestarAds-Criteo", "~> 4.3.1.1"
+  pod "FreestarAds-AppLovin", "~> 11.0.0.1"
+  pod "FreestarAds-AppLovinMax", "~> 11.0.0.2"
+  pod "FreestarAds-Hyprmx", "~> 6.0.3.4"
+  pod "FreestarAds-Yahoo", "~> 1.14.2.2"
+  pod "FreestarAds-Ogury", "~> 2.1.0.3"
+  pod 'FreestarAds-Googleadmob', '~> 9.11.0.4'
+  pod 'FreestarAds-Googleadmob/Facebook', '~> 9.11.0.4'
+  pod 'FreestarAds-GAM', '~> 9.11.0.4'
+  pod 'FreestarAds-GAM/Facebook', '~> 9.11.0.4'
+  pod "FreestarAds-Unity", "~> 4.1.0.4"
+  pod "FreestarAds-Prebid", "~> 2.0.3.6"
+  pod "FreestarAds-TAM", "~> 4.4.3.3"
+  pod "FreestarAds-Vungle", "~> 6.10.6.1"
+  pod "FreestarAds-Nimbus", "~> 1.10.5.1"
+  pod "FreestarAds-Pangle", "~> 3.7.0.1"
 
 ```
 
