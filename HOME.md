@@ -28,7 +28,7 @@ cd freestar_flutter_plugin/example
 flutter run
 ```
 
-## Note:  If TAM adapter is in your Podfile, and your Podfile is not setup to <i>use_frameworks!<i>, then please follow these additional steps to fix workspace build issue(s) due to static linkage.
+### Note:  If TAM adapter is in your Podfile, and your Podfile is not setup to <i>use_frameworks!<i>, then please follow these additional steps to fix workspace build issue(s) due to static linkage.
 
 1. install [cocoapods-pod-linkage](https://github.com/microsoft/cocoapods-pod-linkage) plugin
 2. `gem install "cocoapods-pod-linkage"`
