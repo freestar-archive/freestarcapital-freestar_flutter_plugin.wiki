@@ -28,6 +28,22 @@ cd freestar_flutter_plugin/example
 flutter run
 ```
 
+## Note:  If TAM adapter is in your Podfile, and your Podfile is not setup to <i>use_frameworks!<i>, then please follow these additional steps to fix workspace build issue(s) due to static linkage.
+
+1. install [cocoapods-pod-linkage](https://github.com/microsoft/cocoapods-pod-linkage) plugin
+2. `gem install "cocoapods-pod-linkage"`
+3. Insert this into your Podfile: `plugin 'cocoapods-pod-linkage'`
+4. Insert this into your Podfile: `use_frameworks! :linkage => :static`
+5. Using Xcode, add a new build run script phase into your target
+6. Insert this [script](https://gist.github.com/maddapper/09801c57d2a147157b4f8049d7d53a8d#file-cp-fix-pod-resources) into script window 
+7. Move build phase above `[CP] Embed Pods Frameworks`
+
+
+
+
+
+
+
 # Getting Started
 
 Follow these steps to integrate Freestar Flutter plugin (`freestar_flutter_plugin`) package into your Flutter app.  The first step will be Dart setup.  The Android and iOS sub-sections will follow. 
