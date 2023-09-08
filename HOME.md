@@ -339,23 +339,27 @@ The last three relate to the [CocoaPods](https://cocoapods.org) system, used bot
 1. Specify the iOS version: `platform :ios, '11.0'`. This is the minimum supported version. Freestar supports iOS 10.0 and above.
 2. In the `target '{YOUR_APP_NAME}'` section, list the advertsing partners from which you would like to see ads:
 ```
+   pod "FSLPromisesObjC", :linkage => :dynamic
+  pod "FMDB", :linkage => :dynamic
+     
   pod "FreestarAds-AdColony", "~> 4.7.2.1"
+  pod "FreestarAds-AppLovin", "~> 11.11.3.3"
+  pod "FreestarAds-AppLovinMax", "~> 11.11.3.4"
   pod "FreestarAds-Criteo", "~> 4.3.1.1"
-  pod "FreestarAds-AppLovin", "~> 11.0.0.1"
-  pod "FreestarAds-AppLovinMax", "~> 11.0.0.2"
+  pod "FreestarAds-Fyber2", "~> 8.2.4.3"
+  pod 'FreestarAds-GAM', '~> 10.9.0.7'
+  pod 'FreestarAds-GAM/Facebook', '~> 10.9.0.7'
+  pod 'FreestarAds-Googleadmob', '~> 10.9.0.7'
+  pod 'FreestarAds-Googleadmob/Facebook', '~> 10.9.0.7'
   pod "FreestarAds-Hyprmx", "~> 6.0.3.4"
-  pod "FreestarAds-Yahoo", "~> 1.14.2.2"
   pod "FreestarAds-Ogury", "~> 2.1.0.3"
-  pod 'FreestarAds-Googleadmob', '~> 9.11.0.4'
-  pod 'FreestarAds-Googleadmob/Facebook', '~> 9.11.0.4'
-  pod 'FreestarAds-GAM', '~> 9.11.0.4'
-  pod 'FreestarAds-GAM/Facebook', '~> 9.11.0.4'
-  pod "FreestarAds-Unity", "~> 4.1.0.4"
-  pod "FreestarAds-Prebid", "~> 2.0.3.6"
-  pod "FreestarAds-TAM", "~> 4.4.3.3"
-  pod "FreestarAds-Vungle", "~> 6.10.6.1"
-  pod "FreestarAds-Nimbus", "~> 1.10.5.1"
-  pod "FreestarAds-Pangle", "~> 3.7.0.1"
+  pod "FreestarAds-Prebid", "~> 2.1.5.13"
+  pod "FreestarAds-TAM", "~> 4.7.5.7"
+  pod "FreestarAds-Unity", "~> 4.8.0.5"
+  pod "FreestarAds-Yahoo", "~> 1.14.2.2"
+  pod "FreestarAds-Nimbus", "~> 2.15.0.5"
+  pod "FreestarAds-Smaato", "~> 22.1.3.1"
+  pod "FreestarAds-Vungle", "~> 7.0.1.3"
 
 ```
 
