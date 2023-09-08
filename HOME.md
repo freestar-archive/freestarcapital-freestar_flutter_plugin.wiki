@@ -35,9 +35,10 @@ flutter run
 3. Insert this into your Podfile: `plugin 'cocoapods-pod-linkage'`
 4. Insert this into your Podfile: `use_frameworks! :linkage => :static`
 5. Insert this into your Podfile: `pod "FMDB", :linkage => :dynamic`
-6. Using Xcode, add a new build run script phase into your target
-7. Insert this [script](https://gist.github.com/maddapper/09801c57d2a147157b4f8049d7d53a8d#file-cp-fix-pod-resources) into script window 
-8. Move build phase above `[CP] Embed Pods Frameworks`
+6. Insert this into your Podfile: `pod "FSLPromisesObjC", :linkage => :dynamic`
+7. Using Xcode, add a new build run script phase into your target
+8. Insert this [script](https://gist.github.com/maddapper/09801c57d2a147157b4f8049d7d53a8d#file-cp-fix-pod-resources) into script window 
+9. Move build phase above `[CP] Embed Pods Frameworks`
 
 # Getting Started
 
@@ -336,10 +337,10 @@ The `flutter build ios` command in the terminal will generate an Xcode project f
 
 The last three relate to the [CocoaPods](https://cocoapods.org) system, used both by Flutter and by Freestar to manage iOS library dependencies. To complete the setup, you will need to edit the `Podfile` with the following changes:
 
-1. Specify the iOS version: `platform :ios, '11.0'`. This is the minimum supported version. Freestar supports iOS 10.0 and above.
+1. Specify the iOS version: `platform :ios, '13.0'`. This is the minimum supported version. Freestar supports iOS 10.0 and above.
 2. In the `target '{YOUR_APP_NAME}'` section, list the advertsing partners from which you would like to see ads:
 ```
-   pod "FSLPromisesObjC", :linkage => :dynamic
+  pod "FSLPromisesObjC", :linkage => :dynamic
   pod "FMDB", :linkage => :dynamic
      
   pod "FreestarAds-AdColony", "~> 4.7.2.1"
